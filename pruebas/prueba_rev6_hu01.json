@@ -1,0 +1,114 @@
+{
+ "archivo": "prueba_rev6_hu01.mp4",
+ "titulo": "363 Feet of Rocket… What Came Back? 🚀🌕",
+ "descripcion": "The Saturn V stood 363 feet tall, and it threw away almost all of itself on the way to the Moon: two stages, a ring and the escape tower in under 12 minutes. Only the 10 ft 7 in command module came home. Would you ride it?\n#shorts #saturnv #apollo11 #nasa #rockets #space #engineering #history\n\nMusic: \"In the Hall of the Mountain King\" by Kevin MacLeod (incompetech.com) – Licensed under Creative Commons: By Attribution 4.0",
+ "tema": "Saturn V / Apollo 11 (16/07/1969, Pad 39A): secuencia de lanzamiento y separación de etapas — ignición escalonada de los 5 F-1, liberación de los 4 brazos de sujeción, corte y separación del S-IC con 8 retrocohetes, 5 J-2 del S-II, anillo interetapa y torre de escape eyectados, separación del S-II, S-IVB con 1 J-2, órbita en menos de 12 min, reencendido hacia la Luna; solo volvió el módulo de mando (10 ft 7 in de 363 ft). Prueba de calidad visual rev6 (no se publica).",
+ "duracion_s": 66.233,
+ "qc": {
+  "resultado": "PASS",
+  "herramienta": "hu_qc.py (rev5) sobre el MP4 final",
+  "resumen": "1080x1920, 60 fps constantes, H.264 High yuv420p, BT.709, 66,23 s, 3974 cuadros, -14,3 LUFS, -1,7 dBTP, audio = video, 0 negros/blancos/congelados, 0 textos fuera de zona segura ni encimados, cámara sin NaN ni pegada (mín. 1,4 m), ASR 18/18 líneas OK, hojas de contacto revisadas",
+  "detalle": {
+   "archivo": "prueba_rev6_hu01.mp4",
+   "canal": "historian",
+   "checks": {
+    "resolucion": {
+     "ok": true,
+     "info": "1080x1920"
+    },
+    "fps_constantes": {
+     "ok": true,
+     "info": "r=60/1 avg=60/1"
+    },
+    "codec": {
+     "ok": true,
+     "info": "h264 High yuv420p"
+    },
+    "bt709": {
+     "ok": true,
+     "info": "bt709/bt709/bt709"
+    },
+    "duracion_minima": {
+     "ok": true,
+     "info": "66.23 s"
+    },
+    "cuadros": {
+     "ok": true,
+     "info": "3974 cuadros, esperado 3974"
+    },
+    "audio_ge_video": {
+     "ok": true,
+     "info": "audio 66.233 s / video 66.233 s"
+    },
+    "audio_codec": {
+     "ok": true,
+     "info": "aac 2ch 203474"
+    },
+    "loudness": {
+     "ok": true,
+     "info": "-14.3 LUFS"
+    },
+    "pico_real": {
+     "ok": true,
+     "info": "-1.7 dBTP"
+    },
+    "negros": {
+     "ok": true,
+     "info": "max 1 cuadros negros seguidos"
+    },
+    "blancos": {
+     "ok": true,
+     "info": "max 0 cuadros blancos seguidos"
+    },
+    "congelados": {
+     "ok": true,
+     "info": "max 0 cuadros identicos seguidos"
+    },
+    "texto_zona_segura": {
+     "ok": true,
+     "info": "0 cajas fuera de la zona segura de 12923"
+    },
+    "texto_encimado": {
+     "ok": true,
+     "info": "0 encimados"
+    },
+    "camara_nan_planos": {
+     "ok": true,
+     "info": "dist minima por plano: 0:18.0 1:1000000000.0 2:34.0 3:60.0 4:16.5 5:56.0 6:55.0 7:1.4 8:40.0 9:4.2 10:58.5 11:20.0 12:274.9 13:1000000000.0 14:38.3 15:1000000000.0 16:1000000000.0 17:32.0 18:100000000"
+    },
+    "voz_vs_guion_asr": {
+     "ok": true,
+     "info": "18/18 lineas OK"
+    },
+    "hoja_de_contactos_revisada": {
+     "ok": true,
+     "info": "3 hojas en pr6/sheets"
+    }
+   },
+   "resultado": "PASS",
+   "fallas": []
+  }
+ },
+ "mejoras": [
+  "Motor nuevo shorts-assets/src/hu_rev6_common/ (hu_common intacto): materiales PBR suaves sin flatShading, con bump de largueros/juntas/remaches y rugosidad con desgaste",
+  "Mapa de entorno PMREM por ambiente: reflejos reales en metal y pintura",
+  "Post-proceso: MSAA 4x HalfFloat, limpieza HDR antes del bloom, bloom moderado, gradación + grano y dithering contra bandas",
+  "Saturn V por etapas separables con mecanismos: F-1 con múltiple de escape y turbobomba, cardán, carenados con aletas biseladas y 2 retrocohetes cada uno, anillo interetapa con ullage, 5 J-2, interetapa cónico con retros, S-IVB con APS, IU, SLA, SM con radiadores, CM y torre de escape de celosía con motor de 4 toberas",
+  "Animación mecánica: ignición escalonada 1-2-2 con rampa, brazos de servicio con bisagra y sobrepaso, 4 brazos de sujeción que se abren, mástiles de cola, separaciones secuenciales con retrocohetes y caída con inercia/rotación, anillo que baja por fuera de los J-2, torre de escape que se aleja, reencendido",
+  "Plataforma 39A detallada: Mobile Launcher sobre pedestales con agujero y deflector, torre umbilical instanciada con grúa, terreno, océano animado, VAB, tanques, palmeras; humo lateral del foso, vapor de LOX, hielo que cae",
+  "Mundos nuevos: cielo de gran altura con suelo curvo y nubes en movimiento, Tierra con capa de nubes y atmósfera iluminada, Luna, CM chamuscado con 3 paracaídas que se balancean, estudio técnico con edificio de 36 pisos y personas para escala",
+  "Rim light por plano, luz de relleno en el espacio, cámaras con aceleración/frenado (dolly, travelling, órbita, tilt, seguimiento, plano bajo el ML)",
+  "QC visual del anexo: revisión de modelos desde varias vistas, hojas de contacto con tiempo impreso (stills6.sh/sheet6.py), muestras temporales de cada mecanismo",
+  "Audio: mix6.py con retumbo de cohete por tramos y golpe solo en el hook; ASR normaliza 5F1/J2"
+ ],
+ "pendientes": [
+  "Sin AO real en pantalla (SSAO/GTAO): solo sombras suaves, AO falso de contacto y bump; en SwiftShader GTAO a 1080x1920 multiplicaba el tiempo de render",
+  "Sin profundidad de campo ni motion blur en el post",
+  "Plano de ignición bajo el ML algo saturado de naranja/blanco en el pico de empuje",
+  "No se modelaron los paneles del SLA ni la extracción del LM (sin fuente confirmada en esta corrida)",
+  "Color de la celosía de la torre de escape sin confirmar con fuente (se dejó rojo anaranjado)",
+  "El Mobile Launcher sigue siendo de cajas texturizadas (sin estructura interna ni equipos en la cubierta)",
+  "Humo y nubes son sprites (no volumétricos); la Tierra orbital es textura procedural (no cartografía real)",
+  "No hay personas en la plataforma (a esa hora la zona estaba evacuada); la escala humana se muestra en el estudio técnico"
+ ]
+}

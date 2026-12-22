@@ -1,0 +1,29 @@
+[
+ {
+  "archivo": "short63_historianunplugged.mp4",
+  "hora": "08:00",
+  "titulo": "The Plane That Swallows Rockets 🚀✈️",
+  "descripcion": "In the 1960s, NASA's rocket stages were too big for any normal plane, so the Super Guppy opened its entire nose to swallow stages nearly 22 feet wide. It all started when pilot Jack Conroy mortgaged his own house to build the Pregnant Guppy. Would you fly a plane that opens its nose?\n#shorts #aviation #space #SuperGuppy #Saturn5 #nasa #history #engineering",
+  "redes": "YouTube + Facebook (sin Instagram)",
+  "musica": {
+   "title": "Symphony No. 40 in G minor, K. 550 - I. Molto allegro",
+   "composer": "Wolfgang Amadeus Mozart (1756-1791)",
+   "performer": "Musopen Symphony",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mozart_-_Symphony_No._40_in_G_minor,_K550_-_I._Molto_allegro_(Musopen_Symphony).flac",
+   "license": "Public domain (PD-author Musopen en Commons; Public Domain Mark 1.0 en Archive.org)",
+   "recording_status": "Dominio público por renuncia del titular: Commons {{PD-author|Musopen}} (liberada al dominio público por Musopen); Archive.org declara Public Domain Mark 1.0 y que el proyecto compró y liberó las grabaciones al dominio público",
+   "composition_status": "Dominio público: compositor fallecido en 1791 (Commons: {{PD-old-auto-expired|deathyear=1791}})",
+   "attribution_required": false
+  },
+  "qc_visual": {
+   "total": 10,
+   "maximo": 12,
+   "precision_historica": 2,
+   "calidad_modelado": 2,
+   "animacion_fisica": 2,
+   "camara_composicion": 1,
+   "iluminacion_materiales": 2,
+   "escenarios_efectos": 1
+  }
+ }
+]

@@ -3,7 +3,7 @@
   "archivo": "short64_historianunplugged.mp4",
   "hora": "20:30",
   "titulo": "The Space Station Saved by an Umbrella ☂️🚀",
-  "descripcion": "About a minute after launch in May 1973, Skylab's metal shield was ripped away, taking one solar wing with it and leaving the other jammed shut. Inside, temperatures passed 125°F, so the first crew pushed a folding parasol out of a tiny airlock and later cut the stuck wing free on a spacewalk. Would you have climbed outside to save it?\n#shorts #space #Skylab #nasa #spacestation #history #engineering #astronauts",
+  "descripcion": "About a minute after launch in May 1973, Skylab's metal shield was ripped away, taking one solar wing with it and leaving the other jammed shut. Inside, temperatures passed 125°F, so the first crew pushed a folding parasol out of a small science airlock and later cut the stuck wing free on a spacewalk. Would you have climbed outside to save it?\n#shorts #space #Skylab #nasa #spacestation #history #engineering #astronauts",
   "redes": "YouTube + Facebook (sin Instagram)",
   "musica": {
    "title": "Peer Gynt Suite No. 1, Op. 46 - IV. In the Hall of the Mountain King",
@@ -23,6 +23,33 @@
    "animacion_fisica": 2,
    "camara_composicion": 1,
    "iluminacion_materiales": 2,
+   "escenarios_efectos": 2
+  }
+ },
+ {
+  "archivo": "short65_historianunplugged.mp4",
+  "hora": "23:00",
+  "titulo": "The Ship With a Spinning Gun Tower ⚓🌀",
+  "descripcion": "In 1862, USS Monitor was built in about 100 days and carried one round turret, over 20 feet wide, that steam power and gears could turn almost anywhere. It fought the ironclad Virginia to a draw, sank in a storm off Cape Hatteras that December, and its turret was raised from the seabed in 2002. Would you have sailed in it?\n#shorts #history #navy #USSMonitor #civilwar #ships #engineering #shipwreck",
+  "redes": "YouTube + Facebook (sin Instagram)",
+  "musica": {
+   "title": "The Hebrides (Fingal's Cave), Overture, Op. 26",
+   "composer": "Felix Mendelssohn (1809-1847)",
+   "performer": "Musopen Symphony (así figura en Wikimedia Commons)",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mendelssohn_-_Hebrides_Overture,_Op._26_(Musopen_Symphony).flac",
+   "license": "Public domain (PD-author Musopen en Commons; Public Domain Mark 1.0 en Archive.org)",
+   "recording_status": "Dominio público por renuncia del titular: Commons {{PD-author|Musopen}}; Archive.org declara Public Domain Mark 1.0",
+   "composition_status": "Dominio público: compositor fallecido en 1847 (Commons: {{PD-old-auto-expired|deathyear=1847}})",
+   "attribution_required": false
+  },
+  "qc_visual": {
+   "total": 10,
+   "maximo": 12,
+   "precision_historica": 2,
+   "calidad_modelado": 2,
+   "animacion_fisica": 2,
+   "camara_composicion": 1,
+   "iluminacion_materiales": 1,
    "escenarios_efectos": 2
   }
  }

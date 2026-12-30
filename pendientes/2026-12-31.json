@@ -1,0 +1,29 @@
+[
+ {
+  "archivo": "short68_historianunplugged.mp4",
+  "hora": "08:00",
+  "titulo": "All 4 Engines Stopped at 37,000 ft ✈️🌋",
+  "descripcion": "In 1982, British Airways Flight 9 flew into invisible volcanic ash over Java, and all four engines of the Boeing 747 flamed out at 37,000 feet. The ash had melted inside the engines like glass; as the jet glided into colder, cleaner air, the crust broke away and the engines roared back. All 263 people on board survived. Would you have stayed calm?\n#shorts #aviation #boeing747 #volcano #history #engineering #plane #airplane",
+  "redes": "YouTube + Facebook (sin Instagram)",
+  "musica": {
+   "title": "Coriolan Overture, Op. 62",
+   "composer": "Ludwig van Beethoven (1770-1827)",
+   "performer": "Musopen Symphony (así figura en Wikimedia Commons)",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beethoven_-_Coriolan_Overture,_Op._62_(Musopen_Symphony).flac",
+   "license": "Public domain (PD-author Musopen en Commons; Public Domain Mark 1.0 en Archive.org)",
+   "recording_status": "Dominio público por renuncia del titular: Commons {{PD-author|Musopen}}; Archive.org declara Public Domain Mark 1.0",
+   "composition_status": "Dominio público: compositor fallecido en 1827 (Commons: PD-old-auto-expired / PD-old-X-expired)",
+   "attribution_required": false
+  },
+  "qc_visual": {
+   "total": 11,
+   "maximo": 12,
+   "precision_historica": 2,
+   "calidad_modelado": 2,
+   "animacion_fisica": 2,
+   "camara_composicion": 1,
+   "iluminacion_materiales": 2,
+   "escenarios_efectos": 2
+  }
+ }
+]

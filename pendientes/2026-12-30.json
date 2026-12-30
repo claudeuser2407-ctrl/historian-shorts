@@ -25,5 +25,32 @@
    "iluminacion_materiales": 2,
    "escenarios_efectos": 2
   }
+ },
+ {
+  "archivo": "short67_historianunplugged.mp4",
+  "hora": "23:00",
+  "titulo": "A Cargo Plane Landed on a Carrier, No Hook ✈️⚓",
+  "descripcion": "In 1963, a Marine KC-130F Hercules with a 132-foot wingspan landed on the aircraft carrier USS Forrestal 21 times, with no tailhook, no arresting cables and no catapult. It stopped in about 267 feet, took off in 745 feet at 121,000 pounds, and it is still the largest and heaviest plane ever to land on a carrier. Would you have flown it?\n#shorts #aviation #C130 #Hercules #aircraftcarrier #navy #history #engineering",
+  "redes": "YouTube + Facebook (sin Instagram)",
+  "musica": {
+   "title": "Symphony No. 40 in G minor, K. 550 - IV. Finale. Allegro assai",
+   "composer": "Wolfgang Amadeus Mozart (1756-1791)",
+   "performer": "Musopen Symphony (así figura en Wikimedia Commons)",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mozart_-_Symphony_No._40_in_G_minor,_K550_-_IV._Finale._Allegro_assai_(Musopen_Symphony).flac",
+   "license": "Public domain (PD-author Musopen en Commons; Public Domain Mark 1.0 en Archive.org)",
+   "recording_status": "Dominio público por renuncia del titular: Commons {{PD-author|Musopen}}; Archive.org declara Public Domain Mark 1.0",
+   "composition_status": "Dominio público: compositor fallecido en 1791 (Commons: {{PD-old-auto-expired|deathyear=1791}})",
+   "attribution_required": false
+  },
+  "qc_visual": {
+   "total": 11,
+   "maximo": 12,
+   "precision_historica": 2,
+   "calidad_modelado": 2,
+   "animacion_fisica": 2,
+   "camara_composicion": 2,
+   "iluminacion_materiales": 1,
+   "escenarios_efectos": 2
+  }
  }
 ]

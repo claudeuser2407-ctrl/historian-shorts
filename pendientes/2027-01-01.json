@@ -1,0 +1,34 @@
+[
+ {
+  "archivo": "short70_historianunplugged.mp4",
+  "hora": "08:00",
+  "titulo": "NASA Folded a Car and Took It to the Moon 🚗🌕",
+  "descripcion": "In 1971, Apollo 15 carried a 462-pound electric car to the Moon folded flat against the side of the lunar module. The astronauts unpacked it with cloth tapes and pulleys, drove it about 17 miles, and three of these rovers are still parked up there. Could you unfold it?\n#shorts #apollo15 #moon #nasa #space #lunarrover #engineering #history",
+  "redes": "YouTube + Facebook (sin Instagram)",
+  "musica": {
+   "title": "Symphony No. 6 in B minor, Op. 74 'Pathétique' - III. Allegro molto vivace (final)",
+   "composer": "Pyotr Ilyich Tchaikovsky (1840-1893)",
+   "performer": "Musopen Symphony (así figura en Wikimedia Commons)",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tchaikovsky_-_Symphony_No._6_in_B_minor,_Op._74_'Pathétique'_-_III._Allegro_molto_vivace_(Musopen_Symphony).flac",
+   "license": "Public domain (PD-author Musopen en Commons; Public Domain Mark 1.0 en Archive.org)",
+   "recording_status": "Dominio público por renuncia del titular: Commons {{PD-author|Musopen}}; Archive.org declara Public Domain Mark 1.0",
+   "composition_status": "Dominio público: compositor fallecido en 1893 (Commons: {{PD-old-auto-expired}})",
+   "attribution_required": false
+  },
+  "qc_visual": {
+   "total": 10,
+   "maximo": 12,
+   "precision_historica": 2,
+   "calidad_modelado": 2,
+   "animacion_fisica": 2,
+   "camara_composicion": 1,
+   "iluminacion_materiales": 1,
+   "escenarios_efectos": 2,
+   "integridad_modelos": {
+    "criticos": 0,
+    "moderados": 2,
+    "qc_modelo": "PASS"
+   }
+  }
+ }
+]

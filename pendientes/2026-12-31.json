@@ -25,5 +25,32 @@
    "iluminacion_materiales": 2,
    "escenarios_efectos": 2
   }
+ },
+ {
+  "archivo": "short69_historianunplugged.mp4",
+  "hora": "14:00",
+  "titulo": "This Ship Lifted an Oil Platform in 10 Seconds 🚢🏗️",
+  "descripcion": "Pioneering Spirit, the largest ship in the world by gross tonnage, slid its split bow around the Brent Delta platform in the North Sea and lifted its 24,000-tonne topside off three concrete legs in about ten seconds, using ballast instead of cranes. It set a world record in 2017, which the same ship later beat. What would you lift with it?\n#shorts #ships #engineering #offshore #northsea #records #maritime #heavylift",
+  "redes": "YouTube + Facebook (sin Instagram)",
+  "musica": {
+   "title": "Egmont Overture, Op. 84 (coda final)",
+   "composer": "Ludwig van Beethoven (1770-1827)",
+   "performer": "Musopen Symphony (así figura en Wikimedia Commons)",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beethoven_-_Egmont_Overture,_Op._84_(Musopen_Symphony).flac",
+   "license": "Public domain (PD-author Musopen en Commons; Public Domain Mark 1.0 en Archive.org)",
+   "recording_status": "Dominio público por renuncia del titular: Commons {{PD-author|Musopen}}; Archive.org declara Public Domain Mark 1.0",
+   "composition_status": "Dominio público: compositor fallecido en 1827 (Commons: PD-old-auto-expired / PD-old-X-expired)",
+   "attribution_required": false
+  },
+  "qc_visual": {
+   "total": 10,
+   "maximo": 12,
+   "precision_historica": 2,
+   "calidad_modelado": 1,
+   "animacion_fisica": 2,
+   "camara_composicion": 2,
+   "iluminacion_materiales": 1,
+   "escenarios_efectos": 2
+  }
  }
 ]

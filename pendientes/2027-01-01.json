@@ -30,5 +30,37 @@
     "qc_modelo": "PASS"
    }
   }
+ },
+ {
+  "archivo": "short71_historianunplugged.mp4",
+  "hora": "14:00",
+  "titulo": "The CIA Tried to Steal a Soviet Sub 🚢🕵️",
+  "descripcion": "In 1974, a secret CIA ship disguised as Howard Hughes's sea-floor mining project lowered a giant claw more than three miles down to lift the Soviet submarine K-129. Part of the claw broke on the way up, and only one section reached the ship. Asked about it later, the CIA would neither confirm nor deny. Could you keep a secret that big?\n#shorts #ships #cia #submarine #coldwar #history #engineering #ocean",
+  "redes": "YouTube + Facebook (sin Instagram)",
+  "musica": {
+   "title": "Má vlast - Vltava (The Moldau) (tema principal)",
+   "composer": "Bedřich Smetana (1824-1884)",
+   "performer": "Musopen Symphony (así figura en Wikimedia Commons)",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Smetana_-_Má_Vlast_-_Vltava_(Musopen_Symphony).flac",
+   "license": "Public domain (PD-author Musopen en Commons; Public Domain Mark 1.0 en Archive.org)",
+   "recording_status": "Dominio público por renuncia del titular: Commons {{PD-author|Musopen}}; Archive.org declara Public Domain Mark 1.0",
+   "composition_status": "Dominio público: compositor fallecido en 1884 (Commons: {{PD-old-auto-expired}})",
+   "attribution_required": false
+  },
+  "qc_visual": {
+   "total": 10,
+   "maximo": 12,
+   "precision_historica": 2,
+   "calidad_modelado": 1,
+   "animacion_fisica": 2,
+   "camara_composicion": 1,
+   "iluminacion_materiales": 2,
+   "escenarios_efectos": 2,
+   "integridad_modelos": {
+    "criticos": 0,
+    "moderados": 2,
+    "qc_modelo": "PASS"
+   }
+  }
  }
 ]

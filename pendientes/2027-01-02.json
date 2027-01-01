@@ -1,0 +1,34 @@
+[
+ {
+  "archivo": "short72_historianunplugged.mp4",
+  "hora": "08:00",
+  "titulo": "NASA Landed on Mars by Bouncing 🎈🔴",
+  "descripcion": "In 1997, Mars Pathfinder hit Mars at 31 mph wrapped in a 19-foot ball of airbags and bounced at least 15 times, the first bounce about 50 feet high. When it stopped, three petals opened and out rolled Sojourner, the first wheeled vehicle ever driven on another planet. Would you ride that bounce?\n#shorts #mars #nasa #pathfinder #sojourner #space #engineering #history",
+  "redes": "YouTube + Facebook (sin Instagram)",
+  "musica": {
+   "title": "Symphony No. 4 in A major, Op. 90 'Italian' - IV. Saltarello. Presto",
+   "composer": "Felix Mendelssohn (1809-1847)",
+   "performer": "Musopen Symphony (así figura en Wikimedia Commons)",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mendelssohn_-_Symphony_No._4_in_A_major,_Op._90_'Italian'_-_IV._Saltarello._Presto_(Musopen_Symphony).flac",
+   "license": "Public domain (PD-author Musopen en Commons; Public Domain Mark 1.0 en Archive.org)",
+   "recording_status": "Dominio público por renuncia del titular: Commons {{PD-author|Musopen}}; Archive.org declara Public Domain Mark 1.0",
+   "composition_status": "Dominio público: compositor fallecido en 1847 (Commons: {{PD-old-auto-expired}})",
+   "attribution_required": false
+  },
+  "qc_visual": {
+   "total": 11,
+   "maximo": 12,
+   "precision_historica": 2,
+   "calidad_modelado": 2,
+   "animacion_fisica": 2,
+   "camara_composicion": 1,
+   "iluminacion_materiales": 2,
+   "escenarios_efectos": 2,
+   "integridad_modelos": {
+    "criticos": 0,
+    "moderados": 2,
+    "qc_modelo": "PASS"
+   }
+  }
+ }
+]

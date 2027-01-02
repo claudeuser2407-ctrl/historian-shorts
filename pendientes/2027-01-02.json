@@ -31,5 +31,37 @@
     "corregido_72b": "ruedas de Sojourner apoyadas en la superficie renderizada (|luz| <= 2 mm), rampa apoyada, tela de bolsas continua"
    }
   }
+ },
+ {
+  "archivo": "short73_historianunplugged.mp4",
+  "hora": "14:00",
+  "titulo": "This Plane Folds Its Wing to Fit on a Ship ✈️🚢",
+  "descripcion": "The V-22 Osprey takes off like a helicopter, tilts its rotors forward and flies like a plane. To fit on a ship, its blades fold, its engines tilt flat and the whole wing turns 90 degrees on a steel ring, shrinking it to 63 feet long and 18 feet 5 inches wide. Would you trust a wing that turns?\n#shorts #v22 #osprey #tiltrotor #aviation #marines #engineering #history",
+  "redes": "YouTube + Facebook (sin Instagram)",
+  "musica": {
+   "title": "Tragic Overture, Op. 81",
+   "composer": "Johannes Brahms (1833-1897)",
+   "performer": "Musopen Symphony (así figura en Wikimedia Commons)",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brahms_-_Tragic_Overture,_Op._81_(Musopen_Symphony).flac",
+   "license": "Public domain (PD-author Musopen en Commons; Public Domain Mark 1.0 en Archive.org)",
+   "recording_status": "Dominio público por renuncia del titular: Commons {{PD-author|Musopen}}; Archive.org declara Public Domain Mark 1.0",
+   "composition_status": "Dominio público: compositor fallecido en 1897 (Commons: {{PD-old-auto-expired}})",
+   "attribution_required": false
+  },
+  "qc_visual": {
+   "total": 10,
+   "maximo": 12,
+   "precision_historica": 2,
+   "calidad_modelado": 1,
+   "animacion_fisica": 2,
+   "camara_composicion": 1,
+   "iluminacion_materiales": 2,
+   "escenarios_efectos": 2,
+   "integridad_modelos": {
+    "criticos": 0,
+    "moderados": 2,
+    "qc_modelo": "PASS"
+   }
+  }
  }
 ]

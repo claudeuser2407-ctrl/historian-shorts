@@ -1,6 +1,6 @@
 [
  {
-  "archivo": "short72_historianunplugged.mp4",
+  "archivo": "short72b_historianunplugged.mp4",
   "hora": "08:00",
   "titulo": "NASA Landed on Mars by Bouncing 🎈🔴",
   "descripcion": "In 1997, Mars Pathfinder hit Mars at 31 mph wrapped in a 19-foot ball of airbags and bounced at least 15 times, the first bounce about 50 feet high. When it stopped, three petals opened and out rolled Sojourner, the first wheeled vehicle ever driven on another planet. Would you ride that bounce?\n#shorts #mars #nasa #pathfinder #sojourner #space #engineering #history",
@@ -27,7 +27,8 @@
    "integridad_modelos": {
     "criticos": 0,
     "moderados": 2,
-    "qc_modelo": "PASS"
+    "qc_modelo": "PASS",
+    "corregido_72b": "ruedas de Sojourner apoyadas en la superficie renderizada (|luz| <= 2 mm), rampa apoyada, tela de bolsas continua"
    }
   }
  }

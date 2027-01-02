@@ -33,7 +33,7 @@
   }
  },
  {
-  "archivo": "short73_historianunplugged.mp4",
+  "archivo": "short73b_historianunplugged.mp4",
   "hora": "14:00",
   "titulo": "This Plane Folds Its Wing to Fit on a Ship ✈️🚢",
   "descripcion": "The V-22 Osprey takes off like a helicopter, tilts its rotors forward and flies like a plane. To fit on a ship, its blades fold, its engines tilt flat and the whole wing turns 90 degrees on a steel ring, shrinking it to 63 feet long and 18 feet 5 inches wide. Would you trust a wing that turns?\n#shorts #v22 #osprey #tiltrotor #aviation #marines #engineering #history",
@@ -60,7 +60,8 @@
    "integridad_modelos": {
     "criticos": 0,
     "moderados": 2,
-    "qc_modelo": "PASS"
+    "qc_modelo": "PASS",
+    "corregido_73b": "Osprey apoyado en la superficie renderizada (luz rueda-superficie 0,0 mm en cubierta, ascensor, estudio y pista; ninguna rueda hundida) con sombra de contacto por rueda, por tren y del fuselaje, también a la sombra de la isla"
    }
   }
  }
